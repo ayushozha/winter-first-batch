@@ -1,0 +1,17 @@
+{
+  "name": "winter-first-batch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Choose the morning bake from two demand scenarios, then find the forecast where another tray becomes worthwhile.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/first-batch/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/first-batch/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py first-batch"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
